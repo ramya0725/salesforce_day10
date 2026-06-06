@@ -1,0 +1,51 @@
+College Management System
+1.System Overview
+A Salesforce-based College Management System that manages Students, Faculty, Courses, and Departments using CRM, Data Modeling, Validation Rules, Flows, Apex, Triggers, and LWC.
+2.Features
+Student Registration
+Course Management
+Faculty Management
+Department Management
+Attendance Tracking
+Automated Notifications
+3.Data Model
+Student
+Faculty
+Course
+Department
+4.Relationships
+Student ↔ Course
+Faculty ↔ Course
+Department ↔ Faculty
+5.Validation Rules
+Email is mandatory.
+Course seats cannot exceed the allowed limit.
+6.Formula Fields
+Remaining Seats
+Attendance Percentage
+7.Flows
+Auto Confirmation Email
+Attendance Warning Notification
+8.Apex Logic
+Student Eligibility Calculation
+Bulk Record Processing
+9.LWC Screens
+Student Dashboard
+Faculty Dashboard
+Registration Screen
+10.Complete Data Flow
+Student Registration
+      ↓
+LWC Interface
+      ↓
+Validation Rules
+      ↓
+Flow Automation
+      ↓
+Apex Trigger
+      ↓
+Database Update
+      ↓
+Notification
+11.Reflection
+This project helped me understand how frontend (LWC), backend (Apex), database (Objects), automation (Flows), and events (Triggers) work together to build enterprise-level Salesforce applications.
